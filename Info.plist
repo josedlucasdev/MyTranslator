@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>es</string>
+    <key>CFBundleExecutable</key>
+    <string>MyTranslation</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.mytranslation.app</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>MyTranslation</string>
+    <key>CFBundleDisplayName</key>
+    <string>MyTranslation</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSUIElement</key>
+    <false/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>MyTranslation necesita acceso al micrófono de tu headset para transcribir tu voz y traducirla en tiempo real.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>MyTranslation utiliza el reconocimiento de voz local de macOS para transcribir tu voz y la de la llamada con mínima latencia.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>MyTranslation necesita capturar el audio de la aplicación de videollamada (como Google Meet o Zoom) para traducirlo en vivo hacia tus audífonos.</string>
+</dict>
+</plist>
